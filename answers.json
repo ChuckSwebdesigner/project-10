@@ -1,0 +1,46 @@
+{
+  "answers": {
+    "easy": [
+      "cat",
+      "dog",
+      "bat",
+      "hat",
+      "sun",
+      "run",
+      "fun",
+      "sit",
+      "box",
+      "pen",
+      "car",
+      "rat"
+    ],
+    "medium": [
+      "flower",
+      "garden",
+      "planet",
+      "bottle",
+      "candle",
+      "window",
+      "person",
+      "animal",
+      "school",
+      "friend",
+      "summer",
+      "winter"
+    ],
+    "hard": [
+      "wonderful",
+      "beautiful",
+      "adventure",
+      "chocolate",
+      "celebrate",
+      "knowledge",
+      "community",
+      "Christmas",
+      "education",
+      "important",
+      "something",
+      "challenge"
+    ]
+  }
+}
